@@ -1,0 +1,16 @@
+Card ID: T-02
+
+Title: Generate Reports
+
+User Story:
+
+As an Administrative Staff member,
+I want to generate reports,
+So that I can analyze campus recovery performance and track department metrics.
+
+Acceptance Criteria:
+
+1. The statistical reporting module compiles operational summary tables.
+2. The system generates charts for recovered items.
+3. The system generates charts for unclaimed items.
+4. Reports help track campus recovery performance and department metrics.
