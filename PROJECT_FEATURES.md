@@ -14,3 +14,17 @@
 
 \- Closes the active item ticket after handover.
 
+
+
+\## T-02: Generate Reports
+
+
+
+\- Generates operational summary tables.
+
+\- Creates statistical charts.
+
+\- Displays recovered and unclaimed item statistics.
+
+\- Helps track campus recovery performance.
+
